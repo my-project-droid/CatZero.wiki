@@ -9,4 +9,5 @@ Use the sidebar on the right to navigate through the official documentation:
 3. **[Sub-GHz & ProtoPirate](Sub-GHz-&-ProtoPirate)** - Automotive signal decoding and sniffing.
 4. **[Infrared Operations](Infrared-Operations)** - TV-B-Gone and signal replay.
 5. **[Brucegotchi Core](Brucegotchi-Core)** - Leveling up your virtual cat companion.
+6. **[Advanced Features](Advanced-Features)** - Advanced Features for the catzero
 
